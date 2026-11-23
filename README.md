@@ -1,4 +1,10 @@
-# A 12-term Waring decomposition of $\sigma_{4,5}$
+# Ranks of Monomials and Elementary Symmetric Polynomials
+<p align="center"><a href="https://arxiv.org/"><img src="https://img.shields.io/badge/arXiv-2602.12121-red?logo=arxiv&logoColor=white" alt="arXiv"></a></p>
+
+This repository contains MATLAB code for the numerical experiments in the paper
+"Ranks of Monomials and Elementary Symmetric Polynomials".
+
+## A 12-term Waring decomposition of $\sigma_{4,5}$
 
 [search_sigma_4_5.py](search_sigma_4_5.py) searches for a 12-term Waring decomposition of the degree-four elementary symmetric polynomial in five variables,
 
