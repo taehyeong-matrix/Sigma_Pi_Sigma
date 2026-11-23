@@ -35,7 +35,7 @@ The script prints the relative coefficient residual for each restart. For each v
 Write the candidate as $\sum_{s=1}^{12}\lambda_s L_s(x)^4$, where $L_s$ are real linear forms with unit-normalized coefficient vectors and $\lambda_s$ are real weights.
 
 <p align="center">
-  <img src="./Fig1.png" width="750"
+  <img src="./Fig1.png" width="650"
        alt="Depth-three powering circuit that computes linear forms, raises them to the fourth power, and sums them with weights.">
 </p>
 
