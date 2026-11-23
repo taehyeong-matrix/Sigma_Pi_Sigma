@@ -34,7 +34,7 @@ The script prints the relative coefficient residual for each restart. For each v
 
 Write the candidate as $\sum_{s=1}^{12}\lambda_s L_s(x)^4$, where $L_s$ are real linear forms with unit-normalized coefficient vectors and $\lambda_s$ are real weights.
 
-![Depth-three powering circuit that computes linear forms, raises them to the fourth power, and sums them with weights.](./Fig1.png)
+<img src="./Fig1.png" width="550" alt="Depth-three powering circuit that computes linear forms, raises them to the fourth power, and sums them with weights.">
 
 Let $A$ contain the coefficients of the 12 fourth powers as its columns, and let $c$ contain the target coefficients. The optimization minimizes
 
