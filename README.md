@@ -1,5 +1,5 @@
 # Ranks of Monomials and Elementary Symmetric Polynomials
-<p align="center"><a href="https://arxiv.org/"><img src="https://img.shields.io/badge/arXiv-2602.12121-red?logo=arxiv&logoColor=white" alt="arXiv"></a></p>
+<p align="center"><a href="https://arxiv.org/"><img src="https://img.shields.io/badge/arXiv-number-red?logo=arxiv&logoColor=white" alt="arXiv"></a></p>
 
 This repository contains MATLAB code for the numerical experiments in the paper
 "Ranks of Monomials and Elementary Symmetric Polynomials".
