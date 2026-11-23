@@ -22,10 +22,10 @@ python -m pip install torch==2.9.1 --index-url https://download.pytorch.org/whl/
 python search_sigma_4_5.py
 ```
 
-To rerun the zero-based restart 17 and save its result, use the following command.
+To rerun the zero-based restart 50 and save its result, use the following command.
 
 ```sh
-python search_sigma_4_5.py --trial-index 17 --output result.json
+python search_sigma_4_5.py --trial-index 50 --output result.json
 ```
 
 The script prints the relative coefficient residual for each restart. For each verified decomposition it prints the rational weight and the integer coefficient vector of each linear form. In the JSON report, a term with `coefficient` $q$ and `linear_form` $(a_1,\ldots,a_5)$ represents $q(a_1x_1+\cdots+a_5x_5)^4$. The report also records settings, environment versions, restart seeds, and exact certificates. The process exits with status `0` if at least one exact decomposition is verified and status `1` if the search completes without one.
