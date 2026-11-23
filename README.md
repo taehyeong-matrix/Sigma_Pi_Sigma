@@ -55,7 +55,7 @@ Both decompositions agree with the formula below up to a permutation of the vari
 
 ## Recovered decomposition
 
-The 12-term identity in the variable order used in the manuscript is
+The 12-term identity is
 
 ```math
 \begin{aligned}
